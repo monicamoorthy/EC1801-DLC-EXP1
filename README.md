@@ -1,23 +1,23 @@
 # EC1801-DLC-EXP1
-### EXPERIMENT 1 
-### MINIMIZATION AND IMPLEMENTATION OF BOOLEAN FUNCTION
+## EXPERIMENT 1 
+## MINIMIZATION AND IMPLEMENTATION OF BOOLEAN FUNCTION <br><br><br>
 ## Aim
-To minimize and implement a Boolean function using logic gates and verify the functionality using Synopsys VCS and DVE.
+To minimize and implement a Boolean function using logic gates and verify the functionality using Synopsys VCS and DVE.<br><br><br>
 ## Software Required
-•	Synopsys VCS
-•	Synopsys DVE
-•	Linux Terminal
-•	Verilog HDL
+•	Synopsys VCS<br>
+•	Synopsys DVE<br>
+•	Linux Terminal<br>
+•	Verilog HDL<br><br><br>
 ## Boolean Function
-Consider the Boolean function:
-F(A,B,C,D)=Σm(0,2,5,7,8,10,13,15)
-The minimized Boolean expression is: F=B'D'+BD
-The function is implemented using Verilog HDL.
+Consider the Boolean function:<br>
+F(A,B,C,D)=Σm(0,2,5,7,8,10,13,15)<br>
+The minimized Boolean expression is: F=B'D'+BD<br>
+The function is implemented using Verilog HDL.<br><br><br>
 ## Files Used
-File	Description
-exp1_boolean_min.v	Verilog design file
-exp1_boolean_min_tb.v	Verilog testbench
-exp1_boolean_min.vcd	VCD waveform dump generated during simulation
+File	Description<br>
+exp1_boolean_min.v	Verilog design file<br>
+exp1_boolean_min_tb.v	Verilog testbench<br>
+exp1_boolean_min.vcd	VCD waveform dump generated during simulation<br><br><br>
 
 ## Verilog Program
 
@@ -34,7 +34,7 @@ exp1_boolean_min.vcd	VCD waveform dump generated during simulation
     
 ## Truth Table
  
-<img width="795" height="311" alt="image" src="https://github.com/user-attachments/assets/dd4ba5b9-016b-4ae5-a693-f309c60c4c0e" />
+<img width="795" height="311" alt="image" src="https://github.com/user-attachments/assets/dd4ba5b9-016b-4ae5-a693-f309c60c4c0e" /><br><br><br>
 
 ## Simulation Procedure
 STEP 1 – Open Terminal
@@ -60,7 +60,7 @@ STEP 5 – Open DVE
 dve -full64
 Other option
 dve -full64 &
-A DVE environment will open.
+A DVE environment will open.<br><br><br>
 
 ## DVE Waveform Verification
 In DVE:
@@ -75,20 +75,20 @@ o	F
 4.	Run/inspect the waveform.
 5.	Verify that F = 1 whenever B and D are equal.
 6.	Verify that F = 0 whenever B and D are different.
-The waveform should agree with the truth table.
+The waveform should agree with the truth table.<br><br><br>
  
-### Expected Result
+## Expected Result
 The Boolean function
 F(A,B,C,D)=Σm(0,2,5,7,8,10,13,15), which simplifies to F=B'D'+BD.
 was minimized to F=B'D'+BD.
-and successfully implemented using Verilog HDL.
+and successfully implemented using Verilog HDL.<br><br><br>
 
 ## OUTPUT
 
 
 
-The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis.
-7. Viva-Voce Questions
+The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis.<br><br><br>
+## Viva-Voce Questions
 1.	What is Boolean function minimization?
 2.	What is a minterm?
 3.	What is a Karnaugh map?
@@ -102,8 +102,8 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 11.	What is the difference between simulation and synthesis?
 12.	Why are A and C absent from the minimized expression?
 13.	What is the purpose of $dumpfile?
-14.	What is the purpose of $dumpvars?
+14.	What is the purpose of $dumpvars?<br><br><br>
 
-Result
-Thus, the Boolean function was minimized, implemented using Verilog HDL, successfully simulated using Synopsys VCS, and verified using Synopsys DVE.
+## Result
+Thus, the Boolean function was minimized, implemented using Verilog HDL, successfully simulated using Synopsys VCS, and verified using Synopsys DVE.<br><br>
 
